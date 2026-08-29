@@ -44,7 +44,6 @@ CREATE TABLE cita (
     CHECK (hora_inicio < hora_fin)
 );
 
--- Datos de ejemplo para probar (opcional, puedes borrar esto)
 INSERT INTO doctor (nombre, especialidad, email) VALUES
     ('Dra. Ana Ruiz', 'Pediatria', 'ana.ruiz@wictself.com'),
     ('Dr. Luis Mena', 'Cardiologia', 'luis.mena@wictself.com');
