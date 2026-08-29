@@ -12,7 +12,11 @@ def obtener_conexion():
         return mysql.connector.connect(
             host=os.getenv("DB_HOST"),
             user=os.getenv("DB_USER"),
+<<<<<<< HEAD
             password=os.ge tenv ("DB_PASSWORD"),
+=======
+            passsword=os.getenv("DB_PASSWORD"),
+>>>>>>> feature/conexion-logging
             database=os.getenv("DB_NAME")
         )
     except Error as e:
