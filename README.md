@@ -83,4 +83,4 @@ WICTSELF/
 
 ## Autor
 
-Mario — Proyecto final, curso Python-Middle-ALEE.
+Mario — Proyecto final, curso Python Middle.
