@@ -34,6 +34,8 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 ## Lección aprendida
 
-[Qué harías distinto la próxima vez para evitar o resolver más rápido este tipo
-de conflicto — por ejemplo, hacer `git pull` antes de empezar a trabajar en una
-rama, o coordinar quién toca qué archivo cuando dos ramas parten del mismo punto.]
+Este conflicto me sirvió para entender algo que en la teoría suena obvio, pero que uno solo aprende viviéndolo: cuando dos ramas parten del mismo punto y tocan las mismas líneas de un archivo, tarde o temprano Git te va a pedir que decidas tú qué se queda. No es un error del programa, es exactamente para lo que sirve el control de versiones.
+
+Lo que más me costó no fue resolver el conflicto en sí —los marcadores <<<<<<<, ======= y >>>>>>> son bastante claros una vez que sabes qué significan—, sino entender por qué había pasado. Creé la segunda rama desde main sin traer primero los cambios que ya había fusionado, así que Git no tenía forma de saber que ambas modificaciones intentaban resolver algo parecido desde ángulos distintos.
+
+De aquí en adelante pienso ser más cuidadoso con el orden en que trabajo mis ramas: hacer git pull o partir siempre desde la versión más reciente de main antes de empezar algo nuevo, y si sé que voy a tocar un archivo que otra rama también está modificando, mejor coordinar o fusionar más seguido en vez de dejar que las ramas se separen demasiado.
