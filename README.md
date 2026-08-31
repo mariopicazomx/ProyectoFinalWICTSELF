@@ -19,35 +19,6 @@ cancelada).
 - Manejo de errores con excepciones propias del dominio.
 - Credenciales de base de datos gestionadas por variables de entorno (`.env`).
 
-## Requisitos
-
-- Python 3.10+
-- MySQL Server 8+
-- Librerías `mysql-connector-python` y `python-dotenv`
-
-## Instalación
-
-1. Clona el repositorio:
-   ```
-   git clone <url-del-repo>
-   cd WICTSELF
-   ```
-
-2. Instala las dependencias:
-   ```
-   pip install -r requirements.txt
-   ```
-
-3. Crea la base de datos ejecutando el script SQL:
-   ```
-   mysql -u root -p < BaseDeDatos/wictself.sql
-   ```
-
-4. Copia `.env.example` a `.env` y ajusta tus credenciales:
-   ```
-   cp .env.example .env
-   ```
-
 ## Cómo correrlo
 
 Desde la raíz del proyecto:
